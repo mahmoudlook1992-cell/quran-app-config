@@ -1,3 +1,1239 @@
 {
-  "version": 1
+  "version": 1,
+  "updated_at": "2026-12-03",
+  "config_repo": "https://raw.githubusercontent.com/mahmoudlook1992-cell/quran-app-config/refs/heads/main/app_links.json",
+  "links": [
+    {
+      "id": "reciter_1_shatri",
+      "category": "reciters",
+      "name": "قارئ #1: أبو بكر الشاطري",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server11.mp3quran.net/shatri/",
+      "url": "https://server11.mp3quran.net/shatri/"
+    },
+    {
+      "id": "reciter_2_hawashi",
+      "category": "reciters",
+      "name": "قارئ #2: أحمد الحواشي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server11.mp3quran.net/hawashi/",
+      "url": "https://server11.mp3quran.net/hawashi/"
+    },
+    {
+      "id": "reciter_3_maher",
+      "category": "reciters",
+      "name": "قارئ #3: ماهر المعيقلي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server12.mp3quran.net/maher/",
+      "url": "https://server12.mp3quran.net/maher/"
+    },
+    {
+      "id": "reciter_4_basit",
+      "category": "reciters",
+      "name": "قارئ #4: عبد الباسط عبد الصمد",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server7.mp3quran.net/basit/",
+      "url": "https://server7.mp3quran.net/basit/"
+    },
+    {
+      "id": "reciter_5_minsh",
+      "category": "reciters",
+      "name": "قارئ #5: محمد صديق المنشاوي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server10.mp3quran.net/minsh/",
+      "url": "https://server10.mp3quran.net/minsh/"
+    },
+    {
+      "id": "reciter_6_afs",
+      "category": "reciters",
+      "name": "قارئ #6: مشاري راشد العفاسي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server8.mp3quran.net/afs/",
+      "url": "https://server8.mp3quran.net/afs/"
+    },
+    {
+      "id": "reciter_7_yasser",
+      "category": "reciters",
+      "name": "قارئ #7: ياسر الدوسري",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server11.mp3quran.net/yasser/",
+      "url": "https://server11.mp3quran.net/yasser/"
+    },
+    {
+      "id": "reciter_8_ajm",
+      "category": "reciters",
+      "name": "قارئ #8: أحمد بن علي العجمي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server10.mp3quran.net/ajm/",
+      "url": "https://server10.mp3quran.net/ajm/"
+    },
+    {
+      "id": "reciter_9_sds",
+      "category": "reciters",
+      "name": "قارئ #9: عبد الرحمن السديس",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server11.mp3quran.net/sds/",
+      "url": "https://server11.mp3quran.net/sds/"
+    },
+    {
+      "id": "reciter_10_s_gmd",
+      "category": "reciters",
+      "name": "قارئ #10: سعد الغامدي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server7.mp3quran.net/s_gmd/",
+      "url": "https://server7.mp3quran.net/s_gmd/"
+    },
+    {
+      "id": "reciter_11_shur",
+      "category": "reciters",
+      "name": "قارئ #11: سعود الشريم",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server7.mp3quran.net/shur/",
+      "url": "https://server7.mp3quran.net/shur/"
+    },
+    {
+      "id": "reciter_12_husary",
+      "category": "reciters",
+      "name": "قارئ #12: محمود خليل الحصري",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server13.mp3quran.net/husr/",
+      "url": "https://server13.mp3quran.net/husr/"
+    },
+    {
+      "id": "reciter_13_fares",
+      "category": "reciters",
+      "name": "قارئ #13: فارس عباد",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server8.mp3quran.net/frs_a/",
+      "url": "https://server8.mp3quran.net/frs_a/"
+    },
+    {
+      "id": "reciter_14_abkr",
+      "category": "reciters",
+      "name": "قارئ #14: إدريس أبكر",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/abkr/",
+      "url": "https://server6.mp3quran.net/abkr/"
+    },
+    {
+      "id": "reciter_15_jaleel",
+      "category": "reciters",
+      "name": "قارئ #15: خالد الجليل",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server10.mp3quran.net/jleel/",
+      "url": "https://server10.mp3quran.net/jleel/"
+    },
+    {
+      "id": "reciter_16_jhn",
+      "category": "reciters",
+      "name": "قارئ #16: عبد الله الجهني",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server13.mp3quran.net/jhn/",
+      "url": "https://server13.mp3quran.net/jhn/"
+    },
+    {
+      "id": "reciter_17_hthfi",
+      "category": "reciters",
+      "name": "قارئ #17: علي عبد الرحمن الحذيفي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server9.mp3quran.net/hthfi/",
+      "url": "https://server9.mp3quran.net/hthfi/"
+    },
+    {
+      "id": "reciter_18_ayyub",
+      "category": "reciters",
+      "name": "قارئ #18: محمد أيوب",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server8.mp3quran.net/ayyub/",
+      "url": "https://server8.mp3quran.net/ayyub/"
+    },
+    {
+      "id": "reciter_19_qtm",
+      "category": "reciters",
+      "name": "قارئ #19: ناصر القطامي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/qtm/",
+      "url": "https://server6.mp3quran.net/qtm/"
+    },
+    {
+      "id": "reciter_20_wdod",
+      "category": "reciters",
+      "name": "قارئ #20: عبد الودود حنيف",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server8.mp3quran.net/wdod/",
+      "url": "https://server8.mp3quran.net/wdod/"
+    },
+    {
+      "id": "reciter_21_bu_khatr",
+      "category": "reciters",
+      "name": "قارئ #21: صلاح بو خاطر",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server8.mp3quran.net/bu_khtr/",
+      "url": "https://server8.mp3quran.net/bu_khtr/"
+    },
+    {
+      "id": "reciter_22_naina",
+      "category": "reciters",
+      "name": "قارئ #22: أحمد نعينع",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server11.mp3quran.net/ahmad_nu/",
+      "url": "https://server11.mp3quran.net/ahmad_nu/"
+    },
+    {
+      "id": "reciter_23_jbrl",
+      "category": "reciters",
+      "name": "قارئ #23: محمد جبريل",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server8.mp3quran.net/jbrl/",
+      "url": "https://server8.mp3quran.net/jbrl/"
+    },
+    {
+      "id": "reciter_24_banna",
+      "category": "reciters",
+      "name": "قارئ #24: محمود علي البنا",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://archive.org/compress/golmami2005_yahoo_002_20180411_2112/",
+      "url": "https://archive.org/compress/golmami2005_yahoo_002_20180411_2112/"
+    },
+    {
+      "id": "reciter_25_bsfr",
+      "category": "reciters",
+      "name": "قارئ #25: عبد الله بصفر",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/bsfr/",
+      "url": "https://server6.mp3quran.net/bsfr/"
+    },
+    {
+      "id": "reciter_26_hani",
+      "category": "reciters",
+      "name": "قارئ #26: هاني الرفاعي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server8.mp3quran.net/hani/",
+      "url": "https://server8.mp3quran.net/hani/"
+    },
+    {
+      "id": "reciter_27_nabil",
+      "category": "reciters",
+      "name": "قارئ #27: نبيل الرفاعي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server9.mp3quran.net/nabil/",
+      "url": "https://server9.mp3quran.net/nabil/"
+    },
+    {
+      "id": "reciter_28_shahat",
+      "category": "reciters",
+      "name": "قارئ #28: محمود الشحات أنور",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://ia801504.us.archive.org/4/items/Mahmoud-Shahat-Anwar/",
+      "url": "https://ia801504.us.archive.org/4/items/Mahmoud-Shahat-Anwar/"
+    },
+    {
+      "id": "reciter_29_mustafa",
+      "category": "reciters",
+      "name": "قارئ #29: مصطفى إسماعيل",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server8.mp3quran.net/mustafa/",
+      "url": "https://server8.mp3quran.net/mustafa/"
+    },
+    {
+      "id": "reciter_30_tblawi",
+      "category": "reciters",
+      "name": "قارئ #30: محمد الطبلاوي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server12.mp3quran.net/tblawi/",
+      "url": "https://server12.mp3quran.net/tblawi/"
+    },
+    {
+      "id": "reciter_31_omar_qaz",
+      "category": "reciters",
+      "name": "قارئ #31: عمر القزابري",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server9.mp3quran.net/omar_warsh/",
+      "url": "https://server9.mp3quran.net/omar_warsh/"
+    },
+    {
+      "id": "reciter_32_raad",
+      "category": "reciters",
+      "name": "قارئ #32: رعد الكردي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://ia601408.us.archive.org/11/items/Raad-Al_Kurdi/",
+      "url": "https://ia601408.us.archive.org/11/items/Raad-Al_Kurdi/"
+    },
+    {
+      "id": "reciter_33_wadih",
+      "category": "reciters",
+      "name": "قارئ #33: وديع اليمني",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/wdee3/",
+      "url": "https://server6.mp3quran.net/wdee3/"
+    },
+    {
+      "id": "reciter_34_balila",
+      "category": "reciters",
+      "name": "قارئ #34: بندر بليلة",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/balilah/",
+      "url": "https://server6.mp3quran.net/balilah/"
+    },
+    {
+      "id": "reciter_35_h_saleh",
+      "category": "reciters",
+      "name": "قارئ #35: حسن صالح",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://ia903208.us.archive.org/21/items/hassan_mohaed_saleh/",
+      "url": "https://ia903208.us.archive.org/21/items/hassan_mohaed_saleh/"
+    },
+    {
+      "id": "reciter_36_islam",
+      "category": "reciters",
+      "name": "قارئ #36: إسلام صبحي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://ia801406.us.archive.org/12/items/002_20221103_202211/",
+      "url": "https://ia801406.us.archive.org/12/items/002_20221103_202211/"
+    },
+    {
+      "id": "reciter_37_hazza",
+      "category": "reciters",
+      "name": "قارئ #37: هزاع البلوشي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server11.mp3quran.net/hazza/",
+      "url": "https://server11.mp3quran.net/hazza/"
+    },
+    {
+      "id": "reciter_38_aloosi",
+      "category": "reciters",
+      "name": "قارئ #38: عبد الرحمن العوسي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/aloosi/",
+      "url": "https://server6.mp3quran.net/aloosi/"
+    },
+    {
+      "id": "reciter_39_a_kamel",
+      "category": "reciters",
+      "name": "قارئ #39: عبد الله كامل",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server16.mp3quran.net/kamel/Rewayat-Hafs-A-n-Assem/",
+      "url": "https://server16.mp3quran.net/kamel/Rewayat-Hafs-A-n-Assem/"
+    },
+    {
+      "id": "reciter_40_lhdan",
+      "category": "reciters",
+      "name": "قارئ #40: محمد اللحيدان",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server8.mp3quran.net/lhdan/",
+      "url": "https://server8.mp3quran.net/lhdan/"
+    },
+    {
+      "id": "reciter_41_s_bud",
+      "category": "reciters",
+      "name": "قارئ #41: صلاح البدير",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/s_bud/",
+      "url": "https://server6.mp3quran.net/s_bud/"
+    },
+    {
+      "id": "reciter_42_a_jaber",
+      "category": "reciters",
+      "name": "قارئ #42: علي جابر",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server11.mp3quran.net/a_jbr/",
+      "url": "https://server11.mp3quran.net/a_jbr/"
+    },
+    {
+      "id": "reciter_43_tnjy",
+      "category": "reciters",
+      "name": "قارئ #43: خليفة الطنيجي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server12.mp3quran.net/tnjy/",
+      "url": "https://server12.mp3quran.net/tnjy/"
+    },
+    {
+      "id": "reciter_44_qasm",
+      "category": "reciters",
+      "name": "قارئ #44: عبد المحسن القاسم",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server8.mp3quran.net/qasm/",
+      "url": "https://server8.mp3quran.net/qasm/"
+    },
+    {
+      "id": "reciter_45_qht",
+      "category": "reciters",
+      "name": "قارئ #45: خالد القحطاني",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server10.mp3quran.net/qht/",
+      "url": "https://server10.mp3quran.net/qht/"
+    },
+    {
+      "id": "reciter_46_khayat",
+      "category": "reciters",
+      "name": "قارئ #46: عبد الله خياط",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server12.mp3quran.net/kyat/",
+      "url": "https://server12.mp3quran.net/kyat/"
+    },
+    {
+      "id": "reciter_47_thubti",
+      "category": "reciters",
+      "name": "قارئ #47: عبد الباري الثبيتي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/thubti/",
+      "url": "https://server6.mp3quran.net/thubti/"
+    },
+    {
+      "id": "reciter_48_taleb",
+      "category": "reciters",
+      "name": "قارئ #48: صالح آل طالب",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server9.mp3quran.net/tlb/",
+      "url": "https://server9.mp3quran.net/tlb/"
+    },
+    {
+      "id": "reciter_49_yahya",
+      "category": "reciters",
+      "name": "قارئ #49: يحيى حوى",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server12.mp3quran.net/yahya/",
+      "url": "https://server12.mp3quran.net/yahya/"
+    },
+    {
+      "id": "reciter_50_zaki",
+      "category": "reciters",
+      "name": "قارئ #50: زكي داغستاني",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server9.mp3quran.net/zaki/",
+      "url": "https://server9.mp3quran.net/zaki/"
+    },
+    {
+      "id": "reciter_51_shirzad",
+      "category": "reciters",
+      "name": "قارئ #51: شيرزاد عبد الرحمن",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server12.mp3quran.net/taher/",
+      "url": "https://server12.mp3quran.net/taher/"
+    },
+    {
+      "id": "reciter_52_tareq",
+      "category": "reciters",
+      "name": "قارئ #52: طارق عبد الغني دعوب",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server10.mp3quran.net/tareq/",
+      "url": "https://server10.mp3quran.net/tareq/"
+    },
+    {
+      "id": "reciter_53_a_bari",
+      "category": "reciters",
+      "name": "قارئ #53: عبد البارئ محمد",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server12.mp3quran.net/bari/",
+      "url": "https://server12.mp3quran.net/bari/"
+    },
+    {
+      "id": "reciter_54_soufi",
+      "category": "reciters",
+      "name": "قارئ #54: عبد الرشيد صوفي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server16.mp3quran.net/soufi/Rewayat-Khalaf-A-n-Hamzah/",
+      "url": "https://server16.mp3quran.net/soufi/Rewayat-Khalaf-A-n-Hamzah/"
+    },
+    {
+      "id": "reciter_55_a_ahmed",
+      "category": "reciters",
+      "name": "قارئ #55: عبد العزيز الأحمد",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server11.mp3quran.net/a_ahmed/",
+      "url": "https://server11.mp3quran.net/a_ahmed/"
+    },
+    {
+      "id": "reciter_56_mtrod",
+      "category": "reciters",
+      "name": "قارئ #56: عبد الله المطرود",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server8.mp3quran.net/mtrod/",
+      "url": "https://server8.mp3quran.net/mtrod/"
+    },
+    {
+      "id": "reciter_57_obk",
+      "category": "reciters",
+      "name": "قارئ #57: عبد المحسن العبيكان",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server12.mp3quran.net/obk",
+      "url": "https://server12.mp3quran.net/obk"
+    },
+    {
+      "id": "reciter_58_kanakeri",
+      "category": "reciters",
+      "name": "قارئ #58: عبد الهادي أحمد كناكري",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/kanakeri/",
+      "url": "https://server6.mp3quran.net/kanakeri/"
+    },
+    {
+      "id": "reciter_59_suwaisi",
+      "category": "reciters",
+      "name": "قارئ #59: علي حجاج السويسي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server9.mp3quran.net/hajjaj/",
+      "url": "https://server9.mp3quran.net/hajjaj/"
+    },
+    {
+      "id": "reciter_60_emad",
+      "category": "reciters",
+      "name": "قارئ #60: عماد زهير حافظ",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/hafz/",
+      "url": "https://server6.mp3quran.net/hafz/"
+    },
+    {
+      "id": "reciter_61_zamil",
+      "category": "reciters",
+      "name": "قارئ #61: ماجد الزامل",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server9.mp3quran.net/zaml/",
+      "url": "https://server9.mp3quran.net/zaml/"
+    },
+    {
+      "id": "reciter_62_m_krm",
+      "category": "reciters",
+      "name": "قارئ #62: محمد عبد الكريم",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server12.mp3quran.net/m_krm/",
+      "url": "https://server12.mp3quran.net/m_krm/"
+    },
+    {
+      "id": "reciter_63_m_khan",
+      "category": "reciters",
+      "name": "قارئ #63: محمد عثمان خان",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/khan/",
+      "url": "https://server6.mp3quran.net/khan/"
+    },
+    {
+      "id": "reciter_64_shemi",
+      "category": "reciters",
+      "name": "قارئ #64: محمود الشيمي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://media.way2quran.com/mahmoud-al-shimi/ad-duri-an-al-kisai/",
+      "url": "https://media.way2quran.com/mahmoud-al-shimi/ad-duri-an-al-kisai/"
+    },
+    {
+      "id": "reciter_65_muftah",
+      "category": "reciters",
+      "name": "قارئ #65: مفتاح السلطني",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://ia903108.us.archive.org/20/items/golmami2005_yahoo_002_20180413/",
+      "url": "https://ia903108.us.archive.org/20/items/golmami2005_yahoo_002_20180413/"
+    },
+    {
+      "id": "reciter_66_musa",
+      "category": "reciters",
+      "name": "قارئ #66: موسى بلال",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server11.mp3quran.net//bilal/",
+      "url": "https://server11.mp3quran.net//bilal/"
+    },
+    {
+      "id": "reciter_67_waleed",
+      "category": "reciters",
+      "name": "قارئ #67: وليد النائحي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server9.mp3quran.net/waleed/",
+      "url": "https://server9.mp3quran.net/waleed/"
+    },
+    {
+      "id": "reciter_68_y_salama",
+      "category": "reciters",
+      "name": "قارئ #68: ياسر سلامة",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server12.mp3quran.net/salamah/Rewayat-Hafs-A-n-Assem/",
+      "url": "https://server12.mp3quran.net/salamah/Rewayat-Hafs-A-n-Assem/"
+    },
+    {
+      "id": "reciter_69_trabulsi",
+      "category": "reciters",
+      "name": "قارئ #69: أحمد خضر الطرابلسي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server10.mp3quran.net/trabulsi/",
+      "url": "https://server10.mp3quran.net/trabulsi/"
+    },
+    {
+      "id": "reciter_70_akhdar",
+      "category": "reciters",
+      "name": "قارئ #70: إبراهيم الأخضر",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/akdr/",
+      "url": "https://server6.mp3quran.net/akdr/"
+    },
+    {
+      "id": "reciter_71_jibreen",
+      "category": "reciters",
+      "name": "قارئ #71: إبراهيم الجبرين",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/jbreen/",
+      "url": "https://server6.mp3quran.net/jbreen/"
+    },
+    {
+      "id": "reciter_72_akram",
+      "category": "reciters",
+      "name": "قارئ #72: أكرم العلاقمي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server9.mp3quran.net/akrm/",
+      "url": "https://server9.mp3quran.net/akrm/"
+    },
+    {
+      "id": "reciter_73_jamal",
+      "category": "reciters",
+      "name": "قارئ #73: جمال شاكر عبد الله",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/jamal/",
+      "url": "https://server6.mp3quran.net/jamal/"
+    },
+    {
+      "id": "reciter_74_k_kafi",
+      "category": "reciters",
+      "name": "قارئ #74: خالد عبد الكافي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server11.mp3quran.net/kafi/",
+      "url": "https://server11.mp3quran.net/kafi/"
+    },
+    {
+      "id": "reciter_75_mohanna",
+      "category": "reciters",
+      "name": "قارئ #75: خالد المهنا",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server11.mp3quran.net/mohna/",
+      "url": "https://server11.mp3quran.net/mohna/"
+    },
+    {
+      "id": "reciter_76_sahl",
+      "category": "reciters",
+      "name": "قارئ #76: سهل ياسين",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/shl/",
+      "url": "https://server6.mp3quran.net/shl/"
+    },
+    {
+      "id": "reciter_77_saber",
+      "category": "reciters",
+      "name": "قارئ #77: صابر عبد الحكم",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server12.mp3quran.net/hkm/",
+      "url": "https://server12.mp3quran.net/hkm/"
+    },
+    {
+      "id": "reciter_78_juhany",
+      "category": "reciters",
+      "name": "قارئ #78: عبد الله عواد الجهني",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server13.mp3quran.net/juhany/",
+      "url": "https://server13.mp3quran.net/juhany/"
+    },
+    {
+      "id": "reciter_79_harthi",
+      "category": "reciters",
+      "name": "قارئ #79: عبد المحسن الحارثي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/mohsin_harthi/",
+      "url": "https://server6.mp3quran.net/mohsin_harthi/"
+    },
+    {
+      "id": "reciter_80_barrak",
+      "category": "reciters",
+      "name": "قارئ #80: محمد البراك",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://ia902801.us.archive.org/2/items/www.elahmad.com_19/",
+      "url": "https://ia902801.us.archive.org/2/items/www.elahmad.com_19/"
+    },
+    {
+      "id": "reciter_81_noreen",
+      "category": "reciters",
+      "name": "قارئ #81: نورين محمد صديق",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server14.mp3quran.net/noreen/",
+      "url": "https://server14.mp3quran.net/noreen/"
+    },
+    {
+      "id": "reciter_82_nfis",
+      "category": "reciters",
+      "name": "قارئ #82: أحمد النفيس",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server16.mp3quran.net/nufais/Rewayat-Hafs-A-n-Assem/",
+      "url": "https://server16.mp3quran.net/nufais/Rewayat-Hafs-A-n-Assem/"
+    },
+    {
+      "id": "reciter_83_salmi",
+      "category": "reciters",
+      "name": "قارئ #83: منصور السالمي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server14.mp3quran.net/mansor/",
+      "url": "https://server14.mp3quran.net/mansor/"
+    },
+    {
+      "id": "reciter_84_dokhin",
+      "category": "reciters",
+      "name": "قارئ #84: هيثم الدخين",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server16.mp3quran.net/h_dukhain/Rewayat-Hafs-A-n-Assem/",
+      "url": "https://server16.mp3quran.net/h_dukhain/Rewayat-Hafs-A-n-Assem/"
+    },
+    {
+      "id": "reciter_85_turki",
+      "category": "reciters",
+      "name": "قارئ #85: بدر التركى",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server10.mp3quran.net/bader/Rewayat-Hafs-A-n-Assem/",
+      "url": "https://server10.mp3quran.net/bader/Rewayat-Hafs-A-n-Assem/"
+    },
+    {
+      "id": "reciter_86_mutairi",
+      "category": "reciters",
+      "name": "قارئ #86: سلمان عبيد المطيري",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://dn711007.ca.archive.org/0/items/salman-obaid-al-mutairi/",
+      "url": "https://dn711007.ca.archive.org/0/items/salman-obaid-al-mutairi/"
+    },
+    {
+      "id": "reciter_87_hatem",
+      "category": "reciters",
+      "name": "قارئ #87: مصطفى خميس",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://media.way2quran.com/mustafa-khamis/hafs-an-asim/",
+      "url": "https://media.way2quran.com/mustafa-khamis/hafs-an-asim/"
+    },
+    {
+      "id": "reciter_88_salman",
+      "category": "reciters",
+      "name": "قارئ #88: سلمان العتيبي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://ia904706.us.archive.org/6/items/002_20221104/",
+      "url": "https://ia904706.us.archive.org/6/items/002_20221104/"
+    },
+    {
+      "id": "reciter_89_taher",
+      "category": "reciters",
+      "name": "قارئ #89: شيرزاد طاهر",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server12.mp3quran.net/taher/",
+      "url": "https://server12.mp3quran.net/taher/"
+    },
+    {
+      "id": "reciter_90_zahrani",
+      "category": "reciters",
+      "name": "قارئ #90: عبد العزيز الزهراني",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server9.mp3quran.net/zahrani/",
+      "url": "https://server9.mp3quran.net/zahrani/"
+    },
+    {
+      "id": "reciter_91_mousa",
+      "category": "reciters",
+      "name": "قارئ #91: عبد الله الموسى",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server14.mp3quran.net/mousa/Rewayat-Hafs-A-n-Assem/",
+      "url": "https://server14.mp3quran.net/mousa/Rewayat-Hafs-A-n-Assem/"
+    },
+    {
+      "id": "reciter_92_arkani",
+      "category": "reciters",
+      "name": "قارئ #92: عبد الولي الأركاني",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/arkani/",
+      "url": "https://server6.mp3quran.net/arkani/"
+    },
+    {
+      "id": "reciter_93_alam_shah",
+      "category": "reciters",
+      "name": "قارئ #93: محمد صالح عالم شاه",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server12.mp3quran.net/shah/",
+      "url": "https://server12.mp3quran.net/shah/"
+    },
+    {
+      "id": "reciter_94_m_rifai",
+      "category": "reciters",
+      "name": "قارئ #94: محمود الرفاعي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server11.mp3quran.net/mrifai/",
+      "url": "https://server11.mp3quran.net/mrifai/"
+    },
+    {
+      "id": "reciter_95_lahoni",
+      "category": "reciters",
+      "name": "قارئ #95: مصطفى اللاهوني",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server6.mp3quran.net/lahoni/",
+      "url": "https://server6.mp3quran.net/lahoni/"
+    },
+    {
+      "id": "reciter_96_mazroyee",
+      "category": "reciters",
+      "name": "قارئ #96: ياسر المزروعي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://listen.ourquraan.com/Yasser_Almazroyee_(ya3kooob)/",
+      "url": "https://listen.ourquraan.com/Yasser_Almazroyee_(ya3kooob)/"
+    },
+    {
+      "id": "reciter_97_shoaie",
+      "category": "reciters",
+      "name": "قارئ #97: يوسف الشويعي",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server9.mp3quran.net/yousef/",
+      "url": "https://server9.mp3quran.net/yousef/"
+    },
+    {
+      "id": "reciter_98_saud",
+      "category": "reciters",
+      "name": "قارئ #98: أحمد سعود",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server11.mp3quran.net/saud/",
+      "url": "https://server11.mp3quran.net/saud/"
+    },
+    {
+      "id": "reciter_99_saber_ahmed",
+      "category": "reciters",
+      "name": "قارئ #99: أحمد صابر",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://server8.mp3quran.net/saber/",
+      "url": "https://server8.mp3quran.net/saber/"
+    },
+    {
+      "id": "reciter_100_s_ramadan",
+      "category": "reciters",
+      "name": "قارئ #100: سيد رمضان",
+      "file": "audio_quran_screen.dart",
+      "default_url": "https://download.tvquran.com/download/recitations/209/158/",
+      "url": "https://download.tvquran.com/download/recitations/209/158/"
+    },
+    {
+      "id": "font_v2_primary",
+      "category": "fonts",
+      "name": "خطوط المصحف V2 (السيرفر الرئيسي)",
+      "file": "quran_reader_screen.dart / assel_quran.dart",
+      "default_url": "https://verses.quran.foundation/fonts/quran/hafs/v2/ttf/",
+      "url": "https://verses.quran.foundation/fonts/quran/hafs/v2/ttf/"
+    },
+    {
+      "id": "font_v2_mirror",
+      "category": "fonts",
+      "name": "خطوط المصحف V2 (المرآة الاحتياطية)",
+      "file": "quran_reader_screen.dart / assel_quran.dart",
+      "default_url": "https://static.qurancdn.com/fonts/quran/hafs/v2/ttf/",
+      "url": "https://static.qurancdn.com/fonts/quran/hafs/v2/ttf/"
+    },
+    {
+      "id": "font_v4_primary",
+      "category": "fonts",
+      "name": "خطوط مصحف التجويد V4 (السيرفر الرئيسي)",
+      "file": "quran_reader_screen.dart / assel_quran.dart",
+      "default_url": "https://verses.quran.foundation/fonts/quran/hafs/v4/colrv1/ttf/",
+      "url": "https://verses.quran.foundation/fonts/quran/hafs/v4/colrv1/ttf/"
+    },
+    {
+      "id": "font_v4_jsdelivr",
+      "category": "fonts",
+      "name": "خطوط مصحف التجويد V4 (مرآة jsDelivr)",
+      "file": "quran_reader_screen.dart / assel_quran.dart",
+      "default_url": "https://cdn.jsdelivr.net/gh/YaseenDotDev/quran-qcf-v4@main/",
+      "url": "https://cdn.jsdelivr.net/gh/YaseenDotDev/quran-qcf-v4@main/"
+    },
+    {
+      "id": "font_v4_github",
+      "category": "fonts",
+      "name": "خطوط مصحف التجويد V4 (مرآة GitHub)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://raw.githubusercontent.com/YaseenDotDev/quran-qcf-v4/main/",
+      "url": "https://raw.githubusercontent.com/YaseenDotDev/quran-qcf-v4/main/"
+    },
+    {
+      "id": "font_setup_v2",
+      "category": "fonts",
+      "name": "خطوط المصحف في شاشة الإعداد الأولي",
+      "file": "quran_setup_screen.dart",
+      "default_url": "https://github.com/quran/quran.com-images/raw/master/fonts/v2/",
+      "url": "https://github.com/quran/quran.com-images/raw/master/fonts/v2/"
+    },
+    {
+      "id": "quranpedia_api_primary",
+      "category": "tafsir_apis",
+      "name": "واجهة القراءات والإعراب والمعاني (الرئيسي)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://api.quranpedia.net/embed",
+      "url": "https://api.quranpedia.net/embed"
+    },
+    {
+      "id": "quranpedia_api_mirror",
+      "category": "tafsir_apis",
+      "name": "واجهة القراءات والإعراب والمعاني (احتياطي)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://quranpedia.net/embed",
+      "url": "https://quranpedia.net/embed"
+    },
+    {
+      "id": "morphology_cdn_1",
+      "category": "tafsir_apis",
+      "name": "قاموس الصرف القرآني (مرآة jsDelivr)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://cdn.jsdelivr.net/gh/cltk/arabic_morphology_quranic-corpus@master/quranic-corpus-morphology-0.4.txt",
+      "url": "https://cdn.jsdelivr.net/gh/cltk/arabic_morphology_quranic-corpus@master/quranic-corpus-morphology-0.4.txt"
+    },
+    {
+      "id": "morphology_cdn_2",
+      "category": "tafsir_apis",
+      "name": "قاموس الصرف القرآني (مرآة GitHub CLTK)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://raw.githubusercontent.com/cltk/arabic_morphology_quranic-corpus/master/quranic-corpus-morphology-0.4.txt",
+      "url": "https://raw.githubusercontent.com/cltk/arabic_morphology_quranic-corpus/master/quranic-corpus-morphology-0.4.txt"
+    },
+    {
+      "id": "morphology_cdn_3",
+      "category": "tafsir_apis",
+      "name": "قاموس الصرف القرآني (مرآة mustafa0x)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://cdn.jsdelivr.net/gh/mustafa0x/quran-morphology@master/quran-morphology.txt",
+      "url": "https://cdn.jsdelivr.net/gh/mustafa0x/quran-morphology@master/quran-morphology.txt"
+    },
+    {
+      "id": "reader_ayah_audio_base",
+      "category": "tafsir_apis",
+      "name": "صوتيات الآيات داخل المصحف (obj.equran.me)",
+      "file": "quran_reader_screen.dart / prophets_stories_screen.dart",
+      "default_url": "https://obj.equran.me/",
+      "url": "https://obj.equran.me/"
+    },
+    {
+      "id": "wbw_audio_primary",
+      "category": "tafsir_apis",
+      "name": "نطق الكلمة بالكلمة (Surahpedia)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://resources.surahpedia.com/Word_by-Word/",
+      "url": "https://resources.surahpedia.com/Word_by-Word/"
+    },
+    {
+      "id": "wbw_audio_mirror",
+      "category": "tafsir_apis",
+      "name": "نطق الكلمة بالكلمة (QuranCDN)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://audio.qurancdn.com/wbw/",
+      "url": "https://audio.qurancdn.com/wbw/"
+    },
+    {
+      "id": "khatm_dua_audio",
+      "category": "tafsir_apis",
+      "name": "صوت دعاء ختم القرآن",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://dn721901.ca.archive.org/0/items/002_20250410/%D8%A7%D9%84%D8%AF%D8%B9%D8%A7%D8%A1.mp3",
+      "url": "https://dn721901.ca.archive.org/0/items/002_20250410/%D8%A7%D9%84%D8%AF%D8%B9%D8%A7%D8%A1.mp3"
+    },
+    {
+      "id": "tafsir_baghawi",
+      "category": "tafsir_apis",
+      "name": "تفسير البغوي (JSON)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://raw.githubusercontent.com/SAFI174/tafsir-json/refs/heads/main/json/ar.baghawi.json",
+      "url": "https://raw.githubusercontent.com/SAFI174/tafsir-json/refs/heads/main/json/ar.baghawi.json"
+    },
+    {
+      "id": "tafsir_jalalayn",
+      "category": "tafsir_apis",
+      "name": "تفسير الجلالين (JSON)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://raw.githubusercontent.com/SAFI174/tafsir-json/refs/heads/main/json/ar.jalalayn.json",
+      "url": "https://raw.githubusercontent.com/SAFI174/tafsir-json/refs/heads/main/json/ar.jalalayn.json"
+    },
+    {
+      "id": "tafsir_muyassar",
+      "category": "tafsir_apis",
+      "name": "التفسير الميسر (JSON)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://raw.githubusercontent.com/SAFI174/tafsir-json/refs/heads/main/json/ar.muyassar.json",
+      "url": "https://raw.githubusercontent.com/SAFI174/tafsir-json/refs/heads/main/json/ar.muyassar.json"
+    },
+    {
+      "id": "tafsir_qurtubi",
+      "category": "tafsir_apis",
+      "name": "تفسير القرطبي (JSON)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://raw.githubusercontent.com/SAFI174/tafsir-json/refs/heads/main/json/ar.qurtubi.json",
+      "url": "https://raw.githubusercontent.com/SAFI174/tafsir-json/refs/heads/main/json/ar.qurtubi.json"
+    },
+    {
+      "id": "tafsir_saadi",
+      "category": "tafsir_apis",
+      "name": "تفسير السعدي (JSON)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://raw.githubusercontent.com/SAFI174/tafsir-json/refs/heads/main/json/ar.saddi.json",
+      "url": "https://raw.githubusercontent.com/SAFI174/tafsir-json/refs/heads/main/json/ar.saddi.json"
+    },
+    {
+      "id": "tafsir_tanweer",
+      "category": "tafsir_apis",
+      "name": "تفسير التحرير والتنوير (JSON)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://raw.githubusercontent.com/SAFI174/tafsir-json/refs/heads/main/json/ar.tanweer.json",
+      "url": "https://raw.githubusercontent.com/SAFI174/tafsir-json/refs/heads/main/json/ar.tanweer.json"
+    },
+    {
+      "id": "tafsir_waseet",
+      "category": "tafsir_apis",
+      "name": "التفسير الوسيط (JSON)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://raw.githubusercontent.com/SAFI174/tafsir-json/refs/heads/main/json/ar.waseet.json",
+      "url": "https://raw.githubusercontent.com/SAFI174/tafsir-json/refs/heads/main/json/ar.waseet.json"
+    },
+    {
+      "id": "assel_minshawi_kids",
+      "category": "assel_kids",
+      "name": "أسيل: المنشاوي معلم بترديد الأطفال (Archive)",
+      "file": "assel_quran.dart",
+      "default_url": "https://archive.org/download/1----6-------128kb---mp3------------quran----6236---ayaat-----__verse--by---ve",
+      "url": "https://archive.org/download/1----6-------128kb---mp3------------quran----6236---ayaat-----__verse--by---ve"
+    },
+    {
+      "id": "assel_husary_kids_zip",
+      "category": "assel_kids",
+      "name": "أسيل: الحصري معلم بترديد الأطفال (Archive ZIP)",
+      "file": "assel_quran.dart",
+      "default_url": "https://archive.org/download/s20261018eeeeeeeeeeee/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D8%AD%D8%B5%D8%B1%D9%8A%20%D9%85%D8%B9%D9%84%D9%85%20%D8%AA%D8%B1%D8%AF%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B7%D9%81%D8%A7%D9%84%20%D9%85%D9%82%D8%B3%D9%85%20%D8%A2%D9%8A%D8%A7%D8%AA%20%D9%83%D8%A7%D9%85%D9%84%2064%20%D9%83%20%D8%A8.zip",
+      "url": "https://archive.org/download/s20261018eeeeeeeeeeee/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D8%AD%D8%B5%D8%B1%D9%8A%20%D9%85%D8%B9%D9%84%D9%85%20%D8%AA%D8%B1%D8%AF%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B7%D9%81%D8%A7%D9%84%20%D9%85%D9%82%D8%B3%D9%85%20%D8%A2%D9%8A%D8%A7%D8%AA%20%D9%83%D8%A7%D9%85%D9%84%2064%20%D9%83%20%D8%A8.zip"
+    },
+    {
+      "id": "assel_husary_no_repeat",
+      "category": "assel_kids",
+      "name": "أسيل: الحصري معلم بدون ترديد (Archive)",
+      "file": "assel_quran.dart",
+      "default_url": "https://archive.org/download/6236-full-quran-6236-ayah-by--alhosary-teacher-without-repeat-kids-128kb--ever",
+      "url": "https://archive.org/download/6236-full-quran-6236-ayah-by--alhosary-teacher-without-repeat-kids-128kb--ever"
+    },
+    {
+      "id": "assel_minshawi_teacher_fb",
+      "category": "assel_kids",
+      "name": "أسيل: المنشاوي معلم احتياطي (EveryAyah)",
+      "file": "assel_quran.dart",
+      "default_url": "https://everyayah.com/data/Minshawy_Teacher_128kbps",
+      "url": "https://everyayah.com/data/Minshawy_Teacher_128kbps"
+    },
+    {
+      "id": "assel_minshawi_murattal_fb",
+      "category": "assel_kids",
+      "name": "أسيل: المنشاوي مرتل احتياطي (EveryAyah)",
+      "file": "assel_quran.dart",
+      "default_url": "https://everyayah.com/data/Minshawy_Murattal_128kbps",
+      "url": "https://everyayah.com/data/Minshawy_Murattal_128kbps"
+    },
+    {
+      "id": "assel_husary_muallim_fb",
+      "category": "assel_kids",
+      "name": "أسيل: الحصري معلم احتياطي (EveryAyah)",
+      "file": "assel_quran.dart",
+      "default_url": "https://everyayah.com/data/Husary_Muallim_128kbps",
+      "url": "https://everyayah.com/data/Husary_Muallim_128kbps"
+    },
+    {
+      "id": "assel_tts_voice",
+      "category": "assel_kids",
+      "name": "أسيل: صوت التشجيع العربي (Google TTS)",
+      "file": "assel_quran.dart",
+      "default_url": "https://translate.google.com/translate_tts",
+      "url": "https://translate.google.com/translate_tts"
+    },
+    {
+      "id": "shorts_json_feed",
+      "category": "shorts",
+      "name": "ملف فيديوهات الشورتس (GitHub JSON)",
+      "file": "islamic_shorts_screen.dart",
+      "default_url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/refs/heads/main/shorts_videos.json",
+      "url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/refs/heads/main/shorts_videos.json"
+    },
+    {
+      "id": "shorts_ch_1",
+      "category": "shorts",
+      "name": "قناة شورتس: أمجد سمير",
+      "file": "islamic_shorts_screen.dart",
+      "default_url": "https://www.youtube.com/@amgad_samir/shorts",
+      "url": "https://www.youtube.com/@amgad_samir/shorts"
+    },
+    {
+      "id": "shorts_ch_2",
+      "category": "shorts",
+      "name": "قناة شورتس #2",
+      "file": "islamic_shorts_screen.dart",
+      "default_url": "https://www.youtube.com/channel/UCr4Kz8-cozLWzGYa1WICePw/shorts",
+      "url": "https://www.youtube.com/channel/UCr4Kz8-cozLWzGYa1WICePw/shorts"
+    },
+    {
+      "id": "shorts_ch_3",
+      "category": "shorts",
+      "name": "قناة شورتس: فتاوى مصطفى العدوي",
+      "file": "islamic_shorts_screen.dart",
+      "default_url": "https://www.youtube.com/user/ftawamostafaaladwy/shorts",
+      "url": "https://www.youtube.com/user/ftawamostafaaladwy/shorts"
+    },
+    {
+      "id": "shorts_ch_4",
+      "category": "shorts",
+      "name": "قناة شورتس: د. محمود المصري",
+      "file": "islamic_shorts_screen.dart",
+      "default_url": "https://www.youtube.com/c/DrMahmoudElmasry/shorts",
+      "url": "https://www.youtube.com/c/DrMahmoudElmasry/shorts"
+    },
+    {
+      "id": "shorts_ch_5",
+      "category": "shorts",
+      "name": "قناة شورتس: دروس البدر",
+      "file": "islamic_shorts_screen.dart",
+      "default_url": "https://www.youtube.com/@dorosalbadr/shorts",
+      "url": "https://www.youtube.com/@dorosalbadr/shorts"
+    },
+    {
+      "id": "shorts_ch_6",
+      "category": "shorts",
+      "name": "قناة شورتس: الشيخ المنجد",
+      "file": "islamic_shorts_screen.dart",
+      "default_url": "https://www.youtube.com/@almunajjid/shorts",
+      "url": "https://www.youtube.com/@almunajjid/shorts"
+    },
+    {
+      "id": "shorts_ch_7",
+      "category": "shorts",
+      "name": "قناة شورتس: عثمان الخميس",
+      "file": "islamic_shorts_screen.dart",
+      "default_url": "https://www.youtube.com/@othmanalkamees/shorts",
+      "url": "https://www.youtube.com/@othmanalkamees/shorts"
+    },
+    {
+      "id": "shorts_ch_8",
+      "category": "shorts",
+      "name": "قناة شورتس: العلمية",
+      "file": "islamic_shorts_screen.dart",
+      "default_url": "https://www.youtube.com/@elmiyachannel/shorts",
+      "url": "https://www.youtube.com/@elmiyachannel/shorts"
+    },
+    {
+      "id": "shorts_ch_9",
+      "category": "shorts",
+      "name": "قناة شورتس: عامر بهجت",
+      "file": "islamic_shorts_screen.dart",
+      "default_url": "https://www.youtube.com/@amerbahjat/shorts",
+      "url": "https://www.youtube.com/@amerbahjat/shorts"
+    },
+    {
+      "id": "shorts_ch_10",
+      "category": "shorts",
+      "name": "قناة شورتس: الراسخون في العلم",
+      "file": "islamic_shorts_screen.dart",
+      "default_url": "https://www.youtube.com/user/alrasekhooncom/shorts",
+      "url": "https://www.youtube.com/user/alrasekhooncom/shorts"
+    },
+    {
+      "id": "shorts_ch_11",
+      "category": "shorts",
+      "name": "قناة شورتس: د. أحمد العربي",
+      "file": "islamic_shorts_screen.dart",
+      "default_url": "https://www.youtube.com/@Drahmedelarabyofficial/shorts",
+      "url": "https://www.youtube.com/@Drahmedelarabyofficial/shorts"
+    },
+    {
+      "id": "shorts_ch_12",
+      "category": "shorts",
+      "name": "قناة شورتس: جرعة بودكاست",
+      "file": "islamic_shorts_screen.dart",
+      "default_url": "https://www.youtube.com/@%D8%AC%D8%B1%D8%B9%D8%A9_%D8%A8%D9%88%D8%AF%D9%83%D8%A7%D8%B3%D8%AA1/shorts",
+      "url": "https://www.youtube.com/@%D8%AC%D8%B1%D8%B9%D8%A9_%D8%A8%D9%88%D8%AF%D9%83%D8%A7%D8%B3%D8%AA1/shorts"
+    },
+    {
+      "id": "shorts_ch_13",
+      "category": "shorts",
+      "name": "قناة شورتس: د. محمد راتب النابلسي",
+      "file": "islamic_shorts_screen.dart",
+      "default_url": "https://www.youtube.com/@MhdRatebAlNabulsi/shorts",
+      "url": "https://www.youtube.com/@MhdRatebAlNabulsi/shorts"
+    },
+    {
+      "id": "app_version_json",
+      "category": "hadith_quiz",
+      "name": "ملف فحص تحديثات التطبيق (version.json)",
+      "file": "app_update_manager.dart",
+      "default_url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/refs/heads/main/version.json",
+      "url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/refs/heads/main/version.json"
+    },
+    {
+      "id": "quran_data_json",
+      "category": "hadith_quiz",
+      "name": "ملف بيانات القرآن الكريم (quran.json)",
+      "file": "audio_quran_screen.dart / favorite_reciters_screen.dart",
+      "default_url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/quran-data/refs/heads/main/quran.json",
+      "url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/quran-data/refs/heads/main/quran.json"
+    },
+    {
+      "id": "reciters_info_json",
+      "category": "hadith_quiz",
+      "name": "ملف معلومات القراء (reciters_info.json)",
+      "file": "audio_surah_list_screen.dart",
+      "default_url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/refs/heads/main/reciters_info.json",
+      "url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/refs/heads/main/reciters_info.json"
+    },
+    {
+      "id": "daily_hadith_json",
+      "category": "hadith_quiz",
+      "name": "ملف الحديث اليومي (daily_hadith.json)",
+      "file": "daily_hadith_manager.dart",
+      "default_url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/refs/heads/main/daily_hadith.json",
+      "url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/refs/heads/main/daily_hadith.json"
+    },
+    {
+      "id": "quiz_easy_json",
+      "category": "hadith_quiz",
+      "name": "مسابقة إسلامية - مستوى سهل (JSON)",
+      "file": "question_prayer.dart",
+      "default_url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/refs/heads/main/islamic_easy_quiz_500.json",
+      "url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/refs/heads/main/islamic_easy_quiz_500.json"
+    },
+    {
+      "id": "quiz_medium_json",
+      "category": "hadith_quiz",
+      "name": "مسابقة إسلامية - مستوى متوسط (JSON)",
+      "file": "question_prayer.dart",
+      "default_url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/refs/heads/main/islamic_medium_quiz_500.json",
+      "url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/refs/heads/main/islamic_medium_quiz_500.json"
+    },
+    {
+      "id": "quiz_advanced_json",
+      "category": "hadith_quiz",
+      "name": "مسابقة إسلامية - مستوى متقدم (JSON)",
+      "file": "question_prayer.dart",
+      "default_url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/refs/heads/main/islamic_advanced_quiz_500.json",
+      "url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/refs/heads/main/islamic_advanced_quiz_500.json"
+    },
+    {
+      "id": "hadith_ahmed_base",
+      "category": "hadith_quiz",
+      "name": "مسند الإمام أحمد - أبواب (Hadith JSON)",
+      "file": "hadith_reader_screen.dart",
+      "default_url": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/refs/heads/main/db/by_chapter/the_9_books/ahmed/",
+      "url": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/refs/heads/main/db/by_chapter/the_9_books/ahmed/"
+    },
+    {
+      "id": "hadith_9books_base",
+      "category": "hadith_quiz",
+      "name": "الكتب التسعة للأحاديث (Hadith JSON)",
+      "file": "hadith_reader_screen.dart",
+      "default_url": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/v1.2.0/db/by_book/the_9_books/",
+      "url": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/v1.2.0/db/by_book/the_9_books/"
+    },
+    {
+      "id": "weather_open_meteo",
+      "category": "prayer_maps",
+      "name": "واجهة الطقس الحقيقي ودرجة الحرارة (Open-Meteo)",
+      "file": "times_prayer.dart",
+      "default_url": "https://api.open-meteo.com/v1/forecast",
+      "url": "https://api.open-meteo.com/v1/forecast"
+    },
+    {
+      "id": "osm_map_tiles",
+      "category": "prayer_maps",
+      "name": "بلاطات الخريطة التفاعلية (OpenStreetMap)",
+      "file": "times_prayer.dart",
+      "default_url": "https://tile.openstreetmap.org/",
+      "url": "https://tile.openstreetmap.org/"
+    }
+  ]
 }
