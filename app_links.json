@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated_at": "2026-12-03",
   "config_repo": "https://raw.githubusercontent.com/mahmoudlook1992-cell/quran-app-config/refs/heads/main/app_links.json",
   "links": [
@@ -852,20 +852,28 @@
       "url": "https://github.com/quran/quran.com-images/raw/master/fonts/v2/"
     },
     {
-      "id": "quranpedia_api_primary",
+      "id": "quranpedia_embed_primary",
       "category": "tafsir_apis",
-      "name": "واجهة القراءات والإعراب والمعاني (الرئيسي)",
-      "file": "quran_reader_screen.dart",
-      "default_url": "https://api.quranpedia.net/embed",
-      "url": "https://api.quranpedia.net/embed"
-    },
-    {
-      "id": "quranpedia_api_mirror",
-      "category": "tafsir_apis",
-      "name": "واجهة القراءات والإعراب والمعاني (احتياطي)",
+      "name": "واجهة القراءات والإعراب والمعاني (Quranpedia Embed الرسمي)",
       "file": "quran_reader_screen.dart",
       "default_url": "https://quranpedia.net/embed",
       "url": "https://quranpedia.net/embed"
+    },
+    {
+      "id": "quranpedia_api_v1_primary",
+      "category": "tafsir_apis",
+      "name": "واجهة Quranpedia JSON API v1 (الرئيسي)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://api.quranpedia.net/v1",
+      "url": "https://api.quranpedia.net/v1"
+    },
+    {
+      "id": "quranpedia_api_v1_mirror",
+      "category": "tafsir_apis",
+      "name": "واجهة Quranpedia JSON API v1 (المرآة الاحتياطية)",
+      "file": "quran_reader_screen.dart",
+      "default_url": "https://quranpedia.net/api/v1",
+      "url": "https://quranpedia.net/api/v1"
     },
     {
       "id": "morphology_cdn_1",
