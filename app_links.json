@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updated_at": "2026-12-03",
+  "version": 3,
+  "updated_at": "2026-12-06",
   "config_repo": "https://raw.githubusercontent.com/mahmoudlook1992-cell/quran-app-config/refs/heads/main/app_links.json",
   "links": [
     {
@@ -1242,6 +1242,23 @@
       "file": "times_prayer.dart",
       "default_url": "https://tile.openstreetmap.org/",
       "url": "https://tile.openstreetmap.org/"
+    }
+  ],
+  "remote_reciters": [
+    {
+      "id": 101,
+      "name": "أيمن سويد",
+      "code": "101",
+      "baseUrl": "https://dn720702.ca.archive.org/0/items/rabieaaa2019_yahoo_002458947/",
+      "imageUrl": "https://i.pinimg.com/564x/2a/87/9c/2a879cfe13ca784c7e900ff2cfba7e68.jpg",
+      "birth": "1955م",
+      "country": "جامعة الأزهر",
+      "residence": "سوريا",
+      "nationality": "سوري",
+      "religion": "الإسلام",
+      "children": "غير متوفر",
+      "education": "أيمن رشدي سويد عالم سوري في القراءات العشر، يقدّم برامج تلفزيونيّةً مختصّةً بعلم التجويد غالبها على قناة اقرأ الفضائيّة التي أمضى فيها وقتًا طويلًا.",
+      "bio": "أيمن رشدي سويد عالم سوري في القراءات العشر، يقدّم برامج تلفزيونيّةً مختصّةً بعلم التجويد غالبها على قناة اقرأ الفضائيّة التي أمضى فيها وقتًا طويلًا."
     }
   ]
 }
